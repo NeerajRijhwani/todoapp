@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url(image.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* background: #22c1c3;
+  background: linear-gradient(
+    0deg,
+    rgba(34, 193, 195, 1) 0%,
+    rgba(151, 190, 115, 1) 46%,
+    rgba(253, 187, 45, 1) 100%
+  ); */
+}
+.todo-container {
+  width: clamp(300px, 90%, 600px);
+  height: clamp(200px, 90%, 400px);
+  border-radius: 2.5em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1em;
+  background: rgba(212, 206, 206, 0.697);
+}
+h1 {
+  position: relative;
+  width: max-content;
+}
+h1::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(105deg, #e8b10c, #ed0ace);
+  bottom: 0;
+  left: 0;
+}
+#taskInput {
+  width: 90%;
+  padding: 0.5em 1em;
+  border: none;
+  outline: none;
+  font-size: 1.2em;
+  border-radius: 5px;
+}
+.input-container {
+  height: fit-content;
+  width: 95%;
+  position: relative;
+  padding-bottom: 1em;
+  display: flex;
+  margin-top: 1em;
+}
+.input-container::after {
+  content: "";
+  width: 100%;
+  height: 3px;
+  background: rgb(71, 69, 69);
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+.add-icon {
+  height: 100%;
+  background-color: rgb(243, 72, 123);
+  border-radius: 2em;
+  cursor: pointer;
+}
+#addtaskbutton {
+  border: none;
+  background:inherit;
+  border-radius:2em ;
+  width: 9%;
+}
+.edit-icon {
+  height: 3em;
+  width: 2em;
+  flex-shrink: 0;
+  margin-left: 5px;
+  cursor: pointer;
+  border: none;
+  background-color: inherit;
+}
+.delete-icon {
+  height: 3em;
+  margin-left: 5px;
+  width: 2em;
+  flex-shrink: 0;
+  cursor: pointer;
+  border: none;
+  background-color: inherit;
+}
+.task-list {
+  width: 95%;
+  height: 100%;
+  overflow-y: auto;
+}
+.task-list div:nth-child(n) {
+  height: fit-content;
+  font-size: 1.2em;
+  padding: 0.4em;
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 1%;
+  border-radius: 2em;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  /* border: 2px solid black; */
+  background-color: rgb(210, 211, 211);
+  /* box-shadow: 1px 0px 2px 3px rgba(224, 215, 215, 0.546); */
+}
+.task-list button {
+  background-color: rgba(255, 255, 255, 0);
+}
+.task-list span:nth-child(n) {
+  width: 65%;
+  flex-shrink: 1;
+
+  height: fit-content;
+  overflow-wrap: break-word;
+}
+.checkcomplete {
+  flex-shrink: 0;
+  width: 1.5em;
+  height: 1.5em;
+}
